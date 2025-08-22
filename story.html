@@ -7,10 +7,24 @@
     <link rel="stylesheet" href="./style/all.css" />
     <link rel="stylesheet" href="./style/story.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <script type="module" crossorigin src="/htmlcss-task4/assets/main-u-MlIfbk.js"></script>
+    <link rel="stylesheet" crossorigin href="/htmlcss-task4/assets/main-daF9Svyz.css">
   </head>
   <body>
-    <%- include('./layout/header'); -%>
-
+        <nav class="container py-16 px-md-bottom-0 py-md-13 px-md-12 d-flex align-center justify-between">
+      <ul class="d-flex align-center ">
+        <li class="me-48 py-sm-8  px-sm-12">
+          <a href="./index.html">
+            <img src="/htmlcss-task4/assets/logo-RhEl2I3y.svg" alt="logo" />
+          </a>
+        </li>
+        <li class="me-40 px-md-60 d-md-none">
+          <a href="./product.html" class="py-12 ">商品列表</a>
+        </li>
+        <li class="px-md-60 d-md-none"><a href="./story.html" class="py-12 ">品牌故事</a></li>
+      </ul>
+      <a href="" class="p-12 py-md-12"><i class="bi bi-person"></i></a>
+    </nav>
 
     <header class="header">
       <h1 class="h1 h3-md text-white">
@@ -40,7 +54,7 @@
       <!-- img about -->
       <div class="row justify-center">
         <div class="col-10 col-md-4">
-          <img class="mb-24 mb-md-16" src="/assets/images/about.png" alt="品牌簡介" />
+          <img class="mb-24 mb-md-16" src="/htmlcss-task4/assets/about-hxZtk1pT.png" alt="品牌簡介" />
         </div>
       </div>
 
@@ -114,7 +128,32 @@
       
 
 
-<%- include('./layout/footer'); -%>
+<div class="bg-primary-200 d-flex justify-center align-center py-32">
+  <p class="h4 h5-sm me-24 me-se-16">加入會員取得 9 折優惠</p>
+  <button type="button" class="btn btn-dark">馬上註冊</button>
+</div>
 
-<script type="module" src="../main.js"></script>
+<footer class="bg-neutral-100 py-64 py-sm-32">
+  <div class="container">
+    <nav class="d-flex align-center justify-between d-sm-block mb-24">
+      <a href="./index.html" class="mb-sm-8">
+        <img src="/htmlcss-task4/assets/logo-RhEl2I3y.svg" alt="logo" />
+      </a>
+      <ul class="d-flex d-sm-block px-sm-12">
+        <li class="me-40 me-sm-0 mb-sm-4">
+          <a href="./product.html" class="py-12 py-md-12">商品列表</a>
+        </li>
+        <li>
+          <a href="./story.html" class="py-12 pb-md-24">品牌故事</a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="footer copyright">
+      <p class="mb-4">Copyright ©2025 URBNSTYLE</p>
+      <p>All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
 </html>
